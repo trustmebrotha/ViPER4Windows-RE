@@ -36,6 +36,8 @@
 #include "utils/AdaptiveBuffer.h"
 #include "utils/WaveBuffer.h"
 #include <array>
+#include <atomic>
+#include <optional>
 
 class ViPER {
 public:
