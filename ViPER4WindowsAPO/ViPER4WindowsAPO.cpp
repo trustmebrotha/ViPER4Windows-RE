@@ -2,7 +2,6 @@
 #include <chrono>
 #include <cstring>
 
-#include "include/ViPERParams.h"
 #include "viper/ViPER.h"
 
 #include "ViPER4WindowsAPO.h"
