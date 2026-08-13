@@ -60,6 +60,6 @@ jobs:
         with:
           name: ViPER4Windows-RE
           path: |
-            ViPER4WindowsAPO/x64/Release/*.dll
+            ViPER4WindowsAPO/build/Release/*.dll
             ViPER4Windows/build/windows/x64/runner/Release/*
-            Installer/Output/*.exe
+            build/installer/*.exe
